@@ -20,23 +20,23 @@ A skill is a folder with a `SKILL.md`: written steps that an assistant follows f
 
 | Subject | Different skills | Repositories | Bring programs | Open licence | With lines to look at |
 |---|---:|---:|---:|---:|---:|
-| [code](by_subject/code.md) | 1,921 | 73 | 320 | 1,683 | 198 |
-| [other](by_subject/other.md) | 1,899 | 73 | 298 | 1,616 | 157 |
-| [office and automation](by_subject/office-and-automation.md) | 1,523 | 52 | 232 | 700 | 74 |
-| [AI and agents](by_subject/ai-and-agents.md) | 1,447 | 74 | 364 | 1,287 | 242 |
+| [code](by_subject/code.md) | 1,921 | 73 | 320 | 1,645 | 198 |
+| [other](by_subject/other.md) | 1,899 | 73 | 298 | 1,613 | 157 |
+| [office and automation](by_subject/office-and-automation.md) | 1,523 | 52 | 232 | 692 | 74 |
+| [AI and agents](by_subject/ai-and-agents.md) | 1,447 | 74 | 364 | 1,281 | 242 |
 | [design and interfaces](by_subject/design-and-interfaces.md) | 1,190 | 78 | 256 | 1,031 | 30 |
 | [research and science](by_subject/research-and-science.md) | 1,067 | 58 | 231 | 490 | 53 |
 | [cloud and operations](by_subject/cloud-and-operations.md) | 965 | 38 | 316 | 919 | 156 |
 | [security](by_subject/security.md) | 936 | 39 | 474 | 890 | 207 |
-| [writing and documents](by_subject/writing-and-documents.md) | 888 | 75 | 222 | 709 | 62 |
-| [marketing and sales](by_subject/marketing-and-sales.md) | 710 | 46 | 147 | 610 | 59 |
+| [writing and documents](by_subject/writing-and-documents.md) | 888 | 75 | 222 | 707 | 62 |
+| [marketing and sales](by_subject/marketing-and-sales.md) | 710 | 46 | 147 | 601 | 59 |
 | [3D and games](by_subject/3d-and-games.md) | 697 | 35 | 191 | 662 | 18 |
-| [video](by_subject/video.md) | 607 | 48 | 211 | 523 | 96 |
-| [data and analysis](by_subject/data-and-analysis.md) | 516 | 58 | 136 | 420 | 28 |
-| [trading and finance](by_subject/trading-and-finance.md) | 461 | 38 | 184 | 409 | 65 |
-| [product and business](by_subject/product-and-business.md) | 411 | 35 | 89 | 348 | 31 |
+| [video](by_subject/video.md) | 607 | 48 | 211 | 521 | 96 |
+| [data and analysis](by_subject/data-and-analysis.md) | 516 | 58 | 136 | 418 | 28 |
+| [trading and finance](by_subject/trading-and-finance.md) | 461 | 38 | 184 | 407 | 65 |
+| [product and business](by_subject/product-and-business.md) | 411 | 35 | 89 | 346 | 31 |
 | [images](by_subject/images.md) | 380 | 44 | 161 | 317 | 51 |
-| [audio and music](by_subject/audio-and-music.md) | 264 | 41 | 80 | 221 | 54 |
+| [audio and music](by_subject/audio-and-music.md) | 264 | 41 | 80 | 220 | 54 |
 | [motion and animation](by_subject/motion-and-animation.md) | 230 | 31 | 55 | 201 | 9 |
 | [learning](by_subject/learning.md) | 201 | 40 | 53 | 168 | 4 |
 
@@ -251,7 +251,7 @@ Projects that are not collections of skills but work on skills: the format, inst
 
 - Whether a skill is good. Nothing was tried.
 - Stars and licences are as GitHub reported them on the day of reading.
-- A repository without an open licence is listed with its facts only. Its descriptions are not repeated here.
+- A repository without an open licence is listed with its facts only. Its descriptions are not repeated here. The same holds for a description that carries the address of another site.
 - A changed copy of a skill counts as its own skill. Two collections can hold nearly the same text and both are counted.
 - The subject rules are word rules. 1,899 skills fit none of them.
 - Skills about adult content and gambling are not listed (33 skill files).

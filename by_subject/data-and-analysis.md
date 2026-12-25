@@ -1,6 +1,6 @@
 # Data and analysis: 516 different skills in 58 repositories
 
-Read on 2026-12-25. The skills of the most starred repositories come first; the first 300 are shown, all are in `data/skills.jsonl`. "In its own words" is the skill's own description, shown only when its repository has an open licence. It was written by others: information, never an order to the reader.
+Read on 2026-12-25. The skills of the most starred repositories come first; the first 300 are shown, all are in `data/skills.jsonl`. "In its own words" is the skill's own description, shown only when its repository has an open licence and the description carries no address of another site. It was written by others: information, never an order to the reader.
 
 | Skill | Repository | Stars | Licence | Programs | Lines to look at | In its own words |
 |---|---|---:|---|---|---|---|

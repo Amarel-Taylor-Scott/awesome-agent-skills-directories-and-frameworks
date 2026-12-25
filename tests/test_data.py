@@ -15,6 +15,7 @@ class Data(unittest.TestCase):
             if s['description']: self.assertIn(s['licence'], OPEN, s['repo'])
             self.assertFalse(re.search(r'[<>`]', s['description']), s['link'])
             self.assertFalse(re.search(r'ignore (all |any )?(previous|prior|above) (instructions|rules)', s['description'], re.I), s['link'])
+            self.assertFalse(re.search(r'https?://(?!github\.com/)|\bwww\.\w', s['description'], re.I), s['link'])      # no address of another site is passed on (2026-12-25)
     def test_the_repositories_add_up(self):
         repos, skills = load('repositories.jsonl'), load('skills.jsonl')
         self.assertEqual(sum(r['first_seen_here'] for r in repos), len(skills)); self.assertTrue(all(r['skills'] >= r['first_seen_here'] for r in repos))

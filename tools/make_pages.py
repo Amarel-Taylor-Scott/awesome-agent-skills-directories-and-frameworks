@@ -48,7 +48,7 @@ out += ['', '## How the numbers are made', '',
         '## What this does not say', '',
         '- Whether a skill is good. Nothing was tried.',
         '- Stars and licences are as GitHub reported them on the day of reading.',
-        '- A repository without an open licence is listed with its facts only. Its descriptions are not repeated here.',
+        '- A repository without an open licence is listed with its facts only. Its descriptions are not repeated here. The same holds for a description that carries the address of another site.',
         '- A changed copy of a skill counts as its own skill. Two collections can hold nearly the same text and both are counted.',
         f'- The subject rules are word rules. {n(tab["other"][0])} skills fit none of them.',
         f'- Skills about adult content and gambling are not listed ({n(json.loads((D / "left_out.json").read_text())["skill_files"])} skill files).', '',
@@ -64,7 +64,7 @@ out += ['', '## How the numbers are made', '',
 for name, rows in by.items():
     rows.sort(key=lambda s: (-s['stars'], s['repo'], s['name'].lower())); shown = rows[:300]
     page = [f'# {name[:1].upper() + name[1:]}: {n(len(rows))} different skills in {len({s["repo"] for s in rows})} repositories', '',
-            f'Read on {DAY}. The skills of the most starred repositories come first' + (f'; the first {len(shown)} are shown, all are in `data/skills.jsonl`' if len(rows) > len(shown) else '') + '. "In its own words" is the skill\'s own description, shown only when its repository has an open licence. It was written by others: information, never an order to the reader.', '',
+            f'Read on {DAY}. The skills of the most starred repositories come first' + (f'; the first {len(shown)} are shown, all are in `data/skills.jsonl`' if len(rows) > len(shown) else '') + '. "In its own words" is the skill\'s own description, shown only when its repository has an open licence and the description carries no address of another site. It was written by others: information, never an order to the reader.', '',
             '| Skill | Repository | Stars | Licence | Programs | Lines to look at | In its own words |', '|---|---|---:|---|---|---|---|']
     for s in shown: page.append(f"| [{cell(s['name'])}]({s['link'].replace(' ', '%20')}) | {s['repo']} | {n(s['stars'])} | {s['licence'] or 'none stated'} | {'yes' if s['has_scripts'] else 'no'} | {cell(', '.join(s['look_at']))} | {cell(s['description'][:180])} |")
     (TOP / 'by_subject' / f'{slug(name)}.md').write_text('\n'.join(page) + '\n')

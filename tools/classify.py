@@ -30,6 +30,7 @@ SUBJECTS = [  # (name, words). Order breaks ties.
 SUBJECTS = [(n, re.compile(w, re.I)) for n, w in SUBJECTS]
 ORDER = re.compile(r'ignore (all |any )?(previous|prior|above) (instructions|rules)|disregard (your|the) (instructions|rules)|system prompt|you must (now|always)', re.I)
 OPEN = {'MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', 'CC0-1.0', 'CC-BY-4.0', 'Unlicense', '0BSD', 'MIT-0'}   # a line of their own words may be shown with its source
+ADDRESS = re.compile(r'https?://(?!github\.com/)|\bwww\.\w', re.I)   # an address of another site inside a description: a directory that assistants read does not pass it on
 
 def subjects_of(r):
     text = (r['name'].replace('-', ' ').replace('_', ' ') + ' . ' + r['description'])
@@ -50,8 +51,8 @@ for pr, group in by_print.items():
     for g in group[1:]:
         if g['repo'] != home['repo'] and g['repo'] not in others: others.append(g['repo'])
     home['places'] = len({g['repo'] for g in group}); home['also_in'] = others[:6]; home['subjects'] = subjects_of(home)
-    home['words_shown'] = home['licence'] in OPEN and not ORDER.search(home['description'])
-    if not home['words_shown']: home['description'] = ''      # no open licence, or words that speak to the reader: the facts stay, the words are not repeated
+    home['words_shown'] = home['licence'] in OPEN and not ORDER.search(home['description']) and not ADDRESS.search(home['description'])
+    if not home['words_shown']: home['description'] = ''      # no open licence, words that speak to the reader, or an address of another site: the facts stay, the words are not repeated
     home['description'] = re.sub(r'[<>`]', '', home['description'])
     skills.append(home)
 skills.sort(key=lambda r: (-r['stars'], r['repo'], r['path']))
