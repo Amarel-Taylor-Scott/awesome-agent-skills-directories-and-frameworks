@@ -1,0 +1,907 @@
+{
+"Adkid-Zephyr/anti-defensive-writing-Skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 8451
+},
+"Agentchengfeng/chengfeng-videocut-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-10-10",
+"stars": 3343
+},
+"Agents365-ai/drawio-skill": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 11481
+},
+"AlphaGBM/skills": {
+"licence": "MIT",
+"pushed": "2026-12-19",
+"stars": 3541
+},
+"Appllama/appllama-skills": {
+"licence": "MIT",
+"pushed": "2026-11-21",
+"stars": 6444
+},
+"BehiSecc/awesome-claude-skills": {
+"licence": "",
+"pushed": "2026-11-02",
+"stars": 10579
+},
+"ComposioHQ/awesome-claude-skills": {
+"licence": "",
+"pushed": "2026-09-18",
+"stars": 82184
+},
+"ConardLi/garden-skills": {
+"licence": "MIT",
+"pushed": "2026-12-13",
+"stars": 17108
+},
+"DietrichGebert/ponytail": {
+"licence": "MIT",
+"pushed": "2026-12-14",
+"stars": 219217
+},
+"EL4CTEO/blender-skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 7365
+},
+"EpicGames/unreal-engine-skills-for-claude-code-plugin": {
+"licence": "MIT",
+"pushed": "2026-10-27",
+"stars": 2245
+},
+"FrancyJGLisboa/agent-skills-platform": {
+"licence": "MIT",
+"pushed": "2026-09-15",
+"stars": 2424
+},
+"GordenSun/GordenPPTSkill": {
+"licence": "",
+"pushed": "2026-06-22",
+"stars": 4694
+},
+"GuDaStudio/skills": {
+"licence": "MIT",
+"pushed": "2025-12-23",
+"stars": 2001
+},
+"Haojae/scipilot-figure-skill": {
+"licence": "MIT",
+"pushed": "2026-06-15",
+"stars": 3202
+},
+"Illyism/seo-skills": {
+"licence": "MIT",
+"pushed": "2026-12-15",
+"stars": 2691
+},
+"Imbad0202/academic-research-skills": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 61715
+},
+"Jakeschincariol/day-trader-skill": {
+"licence": "MIT",
+"pushed": "2026-10-20",
+"stars": 13243
+},
+"Jakeschincariol/founder-skill": {
+"licence": "MIT",
+"pushed": "2026-10-07",
+"stars": 7088
+},
+"Jakeschincariol/instagram-agent-skill": {
+"licence": "MIT",
+"pushed": "2026-09-13",
+"stars": 14277
+},
+"Jakeschincariol/linkedin-agent-skill": {
+"licence": "MIT",
+"pushed": "2026-09-17",
+"stars": 4845
+},
+"Jakeschincariol/replica-skill": {
+"licence": "MIT",
+"pushed": "2026-10-03",
+"stars": 12884
+},
+"Jakeschincariol/trader-skill": {
+"licence": "MIT",
+"pushed": "2026-10-14",
+"stars": 2727
+},
+"Jakeschincariol/youtube-agent-skill": {
+"licence": "MIT",
+"pushed": "2026-09-16",
+"stars": 11368
+},
+"Jeffallan/claude-skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 12794
+},
+"Jesseovo/last30days-skill-cn": {
+"licence": "",
+"pushed": "2026-12-22",
+"stars": 2441
+},
+"JimLiu/baoyu-skills": {
+"licence": "MIT",
+"pushed": "2026-11-20",
+"stars": 28706
+},
+"JuliusBrussee/caveman": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-23",
+"stars": 128582
+},
+"K-Dense-AI/scientific-agent-skills": {
+"licence": "MIT",
+"pushed": "2026-12-21",
+"stars": 61638
+},
+"KKKKhazix/khazix-skills": {
+"licence": "MIT",
+"pushed": "2026-12-09",
+"stars": 24626
+},
+"Leanmcp/gateway-skills": {
+"licence": "MIT",
+"pushed": "2026-10-07",
+"stars": 2128
+},
+"LeoYeAI/agent-master-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 2283
+},
+"Leonxlnx/taste-skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 133198
+},
+"LottieFiles/motion-design-skill": {
+"licence": "MIT",
+"pushed": "2026-11-23",
+"stars": 4984
+},
+"Master-cai/Research-Paper-Writing-Skills": {
+"licence": "MIT",
+"pushed": "2026-06-23",
+"stars": 9217
+},
+"MengTo/Skills": {
+"licence": "MIT",
+"pushed": "2026-12-21",
+"stars": 13867
+},
+"Moh4696/cinematic-skill": {
+"licence": "MIT",
+"pushed": "2026-11-09",
+"stars": 2244
+},
+"Motionsites-AI/claude-skill": {
+"licence": "",
+"pushed": "2026-11-23",
+"stars": 3986
+},
+"NVIDIA/SkillEvaluator": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-22",
+"stars": 5150
+},
+"NVIDIA/SkillSpector": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-18",
+"stars": 30530
+},
+"NVIDIA/skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-21",
+"stars": 4609
+},
+"NarratorAI-Studio/narrator-ai-cli-skill": {
+"licence": "MIT",
+"pushed": "2026-07-05",
+"stars": 3532
+},
+"NousResearch/hermes-agent-self-evolution": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 6134
+},
+"Nutlope/hallmark": {
+"licence": "MIT",
+"pushed": "2026-11-11",
+"stars": 72511
+},
+"OpenSenseNova/SenseNova-Skills": {
+"licence": "MIT",
+"pushed": "2026-12-15",
+"stars": 6144
+},
+"Orchestra-Research/AI-Research-SKILLs": {
+"licence": "MIT",
+"pushed": "2026-10-11",
+"stars": 15438
+},
+"P4nda0s/reverse-skills": {
+"licence": "",
+"pushed": "2026-05-06",
+"stars": 2425
+},
+"Paramchoudhary/ResumeSkills": {
+"licence": "MIT",
+"pushed": "2026-06-19",
+"stars": 3743
+},
+"RKiding/Awesome-finance-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-03-29",
+"stars": 3167
+},
+"RobMitt/grill-me-skill": {
+"licence": "",
+"pushed": "2026-04-11",
+"stars": 2609
+},
+"Ryze-AI-Adgent/marketing-engineering-skills": {
+"licence": "",
+"pushed": "2026-12-23",
+"stars": 10189
+},
+"Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
+"licence": "MIT",
+"pushed": "2026-12-03",
+"stars": 13148
+},
+"ScrapeCreators/social-media-research-skills": {
+"licence": "MIT",
+"pushed": "2026-12-11",
+"stars": 10096
+},
+"SimoneAvogadro/android-reverse-engineering-skill": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-15",
+"stars": 8978
+},
+"Trystan-SA/product-engineer-skills": {
+"licence": "MIT",
+"pushed": "2026-11-23",
+"stars": 2092
+},
+"UnderleveledBuilder/awesome-short-drama-skills": {
+"licence": "CC0-1.0",
+"pushed": "2026-12-22",
+"stars": 3715
+},
+"VoltAgent/awesome-openclaw-skills": {
+"licence": "MIT",
+"pushed": "2026-12-21",
+"stars": 54427
+},
+"VoltAgent/claude-code-skills": {
+"licence": "MIT",
+"pushed": "2026-12-21",
+"stars": 38540
+},
+"Weizhena/Deep-Research-skills": {
+"licence": "MIT",
+"pushed": "2026-08-23",
+"stars": 2756
+},
+"WordPress/agent-skills": {
+"licence": "",
+"pushed": "2026-12-21",
+"stars": 2482
+},
+"XiaoMaColtAI/math-modeling-skill": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 2047
+},
+"Yuan1z0825/nature-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-23",
+"stars": 58165
+},
+"aaron-he-zhu/aaron-marketing-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-24",
+"stars": 3304
+},
+"addyosmani/agent-skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 126599
+},
+"addyosmani/web-quality-skills": {
+"licence": "MIT",
+"pushed": "2026-08-24",
+"stars": 3362
+},
+"affaan-m/ECC": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 327836
+},
+"agentskills/agentskills": {
+"licence": "Apache-2.0",
+"pushed": "2026-11-04",
+"stars": 28394
+},
+"aiwithremy/claude-skills-llm-council": {
+"licence": "",
+"pushed": "2026-04-26",
+"stars": 3744
+},
+"alchaincyf/darwin-skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 7445
+},
+"alchaincyf/huashu-skills": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 2482
+},
+"alchaincyf/nuwa-skill": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 41165
+},
+"alchaincyf/zhangxuefeng-skill": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 10939
+},
+"alirezarezvani/claude-skills": {
+"licence": "MIT",
+"pushed": "2026-12-05",
+"stars": 31609
+},
+"amElnagdy/delegate-skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 2935
+},
+"anbeime/skill": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 10737
+},
+"antfu/skills": {
+"licence": "MIT",
+"pushed": "2026-12-15",
+"stars": 6176
+},
+"anthropics/skills": {
+"licence": "",
+"pushed": "2026-12-22",
+"stars": 211708
+},
+"antonbabenko/terraform-skill": {
+"licence": "",
+"pushed": "2026-11-19",
+"stars": 2546
+},
+"apify/agent-skills": {
+"licence": "",
+"pushed": "2026-12-10",
+"stars": 2552
+},
+"appeeky/aso-skills": {
+"licence": "MIT",
+"pushed": "2026-12-01",
+"stars": 2455
+},
+"arjun988/blender-skills": {
+"licence": "MIT",
+"pushed": "2026-12-10",
+"stars": 9377
+},
+"artemnovitckii/claude-animation-skills": {
+"licence": "MIT",
+"pushed": "2026-12-14",
+"stars": 3793
+},
+"awesome-skills/code-review-skill": {
+"licence": "MIT",
+"pushed": "2026-09-08",
+"stars": 2465
+},
+"axtonliu/axton-obsidian-visual-skills": {
+"licence": "MIT",
+"pushed": "2026-06-26",
+"stars": 3707
+},
+"ayghri/i-have-adhd": {
+"licence": "MIT",
+"pushed": "2026-12-10",
+"stars": 67664
+},
+"badlogic/pi-skills": {
+"licence": "MIT",
+"pushed": "2026-06-06",
+"stars": 2715
+},
+"bergside/awesome-design-skills": {
+"licence": "MIT",
+"pushed": "2026-06-28",
+"stars": 4168
+},
+"blader/humanizer": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 84144
+},
+"browser-act/skills": {
+"licence": "MIT",
+"pushed": "2026-11-04",
+"stars": 6479
+},
+"brycewang-stanford/Auto-Empirical-Research-Skills": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 5691
+},
+"cathrynlavery/diagram-design": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 83903
+},
+"cloudflare/security-audit-skill": {
+"licence": "MIT",
+"pushed": "2026-12-17",
+"stars": 90038
+},
+"coleam00/excalidraw-diagram-skill": {
+"licence": "",
+"pushed": "2026-03-01",
+"stars": 5486
+},
+"coreyhaines31/marketingskills": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 68269
+},
+"czlonkowski/n8n-skills": {
+"licence": "MIT",
+"pushed": "2026-12-08",
+"stars": 6850
+},
+"danyuchn/asd-ste100-skill": {
+"licence": "MIT",
+"pushed": "2026-12-20",
+"stars": 7675
+},
+"davepoon/buildwithclaude": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 3898
+},
+"davila7/claude-code-templates": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 35212
+},
+"deanpeters/Product-Manager-Skills": {
+"licence": "",
+"pushed": "2026-12-11",
+"stars": 8463
+},
+"dominikmartn/nothing-design-skill": {
+"licence": "MIT",
+"pushed": "2026-11-10",
+"stars": 2970
+},
+"dotnet/skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 6629
+},
+"elayadesign/ai-design-skills": {
+"licence": "MIT",
+"pushed": "2026-11-01",
+"stars": 17914
+},
+"emilkowalski/skills": {
+"licence": "MIT",
+"pushed": "2026-12-17",
+"stars": 67893
+},
+"eternityspring/shuohao-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-21",
+"stars": 7987
+},
+"everyinfra/seo-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-24",
+"stars": 2226
+},
+"foryourhealth111-pixel/Vibe-Skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-22",
+"stars": 3889
+},
+"gamedev-skills/awesome-gamedev-agent-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-20",
+"stars": 17797
+},
+"garrytan/gstack": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 145646
+},
+"geekjourneyx/md2wechat-skill": {
+"licence": "",
+"pushed": "2026-12-04",
+"stars": 3866
+},
+"google-labs-code/stitch-skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-22",
+"stars": 18936
+},
+"google/skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-24",
+"stars": 27337
+},
+"greensock/gsap-skills": {
+"licence": "MIT",
+"pushed": "2026-07-29",
+"stars": 20409
+},
+"gulucaptain/Best-Paper-Writing-Skill": {
+"licence": "",
+"pushed": "2026-11-26",
+"stars": 2002
+},
+"heilcheng/awesome-agent-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 6532
+},
+"hesreallyhim/awesome-claude-code": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 60672
+},
+"higgsfield-ai/skills": {
+"licence": "MIT",
+"pushed": "2026-12-06",
+"stars": 2254
+},
+"himself65/finance-skills": {
+"licence": "MIT",
+"pushed": "2026-11-04",
+"stars": 3727
+},
+"hotcoffeeshake/tong-jincheng-skill": {
+"licence": "MIT",
+"pushed": "2026-11-23",
+"stars": 3042
+},
+"iart-ai/motion-skills": {
+"licence": "MIT",
+"pushed": "2026-12-09",
+"stars": 3656
+},
+"ibelick/ui-skills": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 12660
+},
+"internet-court/internet-court-skill": {
+"licence": "",
+"pushed": "2026-12-17",
+"stars": 7385
+},
+"janestreet/agent_skills": {
+"licence": "MIT",
+"pushed": "2026-11-30",
+"stars": 21612
+},
+"jherrodthomas/automotive-skills-suite": {
+"licence": "MIT",
+"pushed": "2026-10-16",
+"stars": 2885
+},
+"juliobsz/skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 2087
+},
+"kaankiziltug/logo-design-skill": {
+"licence": "MIT",
+"pushed": "2026-12-07",
+"stars": 9934
+},
+"kajisho5/ffmpeg-skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 18667
+},
+"kangarooking/cangjie-skill": {
+"licence": "MIT",
+"pushed": "2026-12-20",
+"stars": 13938
+},
+"lackeyjb/playwright-skill": {
+"licence": "MIT",
+"pushed": "2026-12-01",
+"stars": 3380
+},
+"lewislulu/html-ppt-skill": {
+"licence": "MIT",
+"pushed": "2026-09-14",
+"stars": 9530
+},
+"libukai/awesome-agent-skills": {
+"licence": "",
+"pushed": "2026-10-25",
+"stars": 5260
+},
+"ljagiello/ctf-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 3924
+},
+"majidmanzarpour/threejs-game-skills": {
+"licence": "MIT",
+"pushed": "2026-12-10",
+"stars": 3980
+},
+"mattpocock/skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 356801
+},
+"mcncarl/yichen-skills": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 5598
+},
+"microsoft/SkillOpt": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 20285
+},
+"microsoft/skill-recorder": {
+"licence": "MIT",
+"pushed": "2026-11-25",
+"stars": 6046
+},
+"microsoft/skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 3369
+},
+"mrgoonie/claudekit-skills": {
+"licence": "",
+"pushed": "2026-04-03",
+"stars": 2263
+},
+"mukul975/Anthropic-Cybersecurity-Skills": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-10",
+"stars": 38110
+},
+"multica-ai/andrej-karpathy-skills": {
+"licence": "",
+"pushed": "2026-04-20",
+"stars": 242998
+},
+"muratcankoylan/Agent-Skills-for-Context-Engineering": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 18572
+},
+"muxuuu/serenity-skill": {
+"licence": "MIT",
+"pushed": "2026-10-11",
+"stars": 4227
+},
+"mvanhorn/last30days-skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 87315
+},
+"nextlevelbuilder/ui-ux-pro-max-skill": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 169580
+},
+"ningzimu/codex-ppt-skill": {
+"licence": "MIT",
+"pushed": "2026-11-16",
+"stars": 8679
+},
+"obra/superpowers": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 343228
+},
+"obsidianmd/obsidian-skills": {
+"licence": "MIT",
+"pushed": "2026-12-14",
+"stars": 59832
+},
+"op7418/guizang-ppt-skill": {
+"licence": "AGPL-3.0",
+"pushed": "2026-10-30",
+"stars": 31714
+},
+"op7418/guizang-social-card-skill": {
+"licence": "AGPL-3.0",
+"pushed": "2026-10-30",
+"stars": 8656
+},
+"openai/skills": {
+"licence": "",
+"pushed": "2026-10-28",
+"stars": 30761
+},
+"pbakaus/impeccable": {
+"licence": "Apache-2.0",
+"pushed": "2026-12-24",
+"stars": 130503
+},
+"phuryn/pm-skills": {
+"licence": "MIT",
+"pushed": "2026-11-08",
+"stars": 28949
+},
+"plugin87/ux-ui-agent-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 3348
+},
+"rebelytics/one-skill-to-rule-them-all": {
+"licence": "CC-BY-4.0",
+"pushed": "2026-12-23",
+"stars": 4264
+},
+"s1dashu/ip-as-logo-skill": {
+"licence": "MIT",
+"pushed": "2026-12-22",
+"stars": 6972
+},
+"samber/cc-skills-golang": {
+"licence": "MIT",
+"pushed": "2026-12-01",
+"stars": 4204
+},
+"scenario-labs/skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 6065
+},
+"sergebulaev/linkedin-skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 6802
+},
+"sickn33/agentic-awesome-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 54871
+},
+"supabase/agent-skills": {
+"licence": "MIT",
+"pushed": "2026-12-17",
+"stars": 3278
+},
+"tech-leads-club/agent-skills": {
+"licence": "",
+"pushed": "2026-12-22",
+"stars": 7311
+},
+"tradermonty/claude-trading-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 11251
+},
+"trailofbits/skills": {
+"licence": "CC-BY-SA-4.0",
+"pushed": "2026-12-23",
+"stars": 9137
+},
+"travisvn/awesome-claude-skills": {
+"licence": "",
+"pushed": "2026-04-28",
+"stars": 16188
+},
+"twostraws/Swift-Agent-Skills": {
+"licence": "MIT",
+"pushed": "2026-11-25",
+"stars": 3168
+},
+"twostraws/SwiftUI-Agent-Skill": {
+"licence": "MIT",
+"pushed": "2026-10-26",
+"stars": 6820
+},
+"vercel-labs/agent-skills": {
+"licence": "",
+"pushed": "2026-12-11",
+"stars": 36327
+},
+"vercel-labs/skills": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 44946
+},
+"vibe-motion/skills": {
+"licence": "",
+"pushed": "2026-11-11",
+"stars": 3066
+},
+"vinvcn/mattpocock-skills-zh-CN": {
+"licence": "MIT",
+"pushed": "2026-12-08",
+"stars": 6883
+},
+"virgiliojr94/book-to-skill": {
+"licence": "MIT",
+"pushed": "2026-12-23",
+"stars": 40840
+},
+"wondelai/skills": {
+"licence": "MIT",
+"pushed": "2026-12-25",
+"stars": 3862
+},
+"wshobson/agents": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 44094
+},
+"wuyoscar/GPT-Image2-Skill": {
+"licence": "MIT",
+"pushed": "2026-12-15",
+"stars": 6411
+},
+"xingkongliang/skills-manager": {
+"licence": "MIT",
+"pushed": "2026-12-25",
+"stars": 8242
+},
+"yanliudesign/mono-color-skill": {
+"licence": "MIT",
+"pushed": "2026-09-02",
+"stars": 3903
+},
+"yusufkaraaslan/Skill_Seekers": {
+"licence": "MIT",
+"pushed": "2026-12-16",
+"stars": 15549
+},
+"zLanqing/codex-claude-academic-skills": {
+"licence": "MIT",
+"pushed": "2026-05-14",
+"stars": 6895
+},
+"zenstory-ai/drama-skills": {
+"licence": "MIT",
+"pushed": "2026-12-24",
+"stars": 6219
+},
+"zhaoxuya520/reverse-skill": {
+"licence": "MIT",
+"pushed": "2026-12-20",
+"stars": 46764
+},
+"zhuyansen/awesome-claude-video-skills": {
+"licence": "",
+"pushed": "2026-12-24",
+"stars": 4232
+}
+}

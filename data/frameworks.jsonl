@@ -1,0 +1,20 @@
+{"repo": "agentskills/agentskills", "what": "the written format of a skill"}
+{"repo": "vercel-labs/skills", "what": "a command line program that installs skills into many assistants"}
+{"repo": "xingkongliang/skills-manager", "what": "a desktop program that keeps the skills of many assistants in step"}
+{"repo": "davila7/claude-code-templates", "what": "a register and command line program for skills, agents, commands and hooks"}
+{"repo": "wshobson/agents", "what": "a marketplace of plugins, agents, skills and commands"}
+{"repo": "davepoon/buildwithclaude", "what": "a hub that lists skills, agents, commands, hooks and plugins"}
+{"repo": "NVIDIA/SkillSpector", "what": "a scanner that looks for harm in a skill"}
+{"repo": "NVIDIA/SkillEvaluator", "what": "a way to measure a skill in several tiers, with gates"}
+{"repo": "microsoft/SkillOpt", "what": "a program that improves the text of a skill by trials"}
+{"repo": "alchaincyf/darwin-skill", "what": "a skill that judges, changes, tests and keeps or undoes a change to another skill"}
+{"repo": "rebelytics/one-skill-to-rule-them-all", "what": "a skill that turns corrections into better skills"}
+{"repo": "NousResearch/hermes-agent-self-evolution", "what": "a research kit that changes skills and prompts and tests what changed"}
+{"repo": "virgiliojr94/book-to-skill", "what": "a way to turn books and documents into skills"}
+{"repo": "yusufkaraaslan/Skill_Seekers", "what": "a program that turns documentation sites, repositories and PDFs into skills"}
+{"repo": "kangarooking/cangjie-skill", "what": "a way to turn books, long videos and podcasts into skills"}
+{"repo": "microsoft/skill-recorder", "what": "a desktop program that records work on screen and writes it down as a skill"}
+{"repo": "foryourhealth111-pixel/Vibe-Skills", "what": "a router that picks the skill for a task"}
+{"repo": "obra/superpowers", "what": "a set of skills that works as one method for writing software"}
+{"repo": "affaan-m/ECC", "what": "a large set of skills, rules and memory for a coding assistant"}
+{"repo": "garrytan/gstack", "what": "a set of skills for review, testing and guarded commands"}
