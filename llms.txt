@@ -1,0 +1,39 @@
+# awesome-agent-skills-directories-and-frameworks
+
+> 163 repositories of agent skills, read file by file on 2026-12-25: 26,772 skill files, 16,313 different skills once copies are folded. Every number on this page is counted from the files by the programs in tools/. Nothing here is rated by opinion, and nothing was run.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [By subject](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#by-subject): A subject is given by words in a skill's own name and description (the rules are in tools/classify.py). "other" means that no rule fitted.
+- [The repositories](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#the-repositories): Sorted by how many skills are first seen there. "First seen here" counts a skill for the smallest collection that holds its text: an author's own repository is small, a collection
+- [Frameworks around skills](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#frameworks-around-skills): Projects that are not collections of skills but work on skills: the format, installers, scanners, ways to measure, improve and make them.
+- [How the numbers are made](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#how-the-numbers-are-made): Each repository is cloned at its newest commit, without a working tree and without big files (tools/clone_all.sh).
+- [What this does not say](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#what-this-does-not-say): Whether a skill is good. Nothing was tried; Stars and licences are as GitHub reported them on the day of reading; A repository without an open licence is listed with its facts
+- [Find a skill](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/README.md#find-a-skill): python3 tools/find.py "pdf forms" --open python3 tools/look_at.py PATH_TO_A_SKILL_FOLDER
+
+## Parts
+
+- [check-a-skill-before-use](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/skills/check-a-skill-before-use/SKILL.md): Check an agent skill before it is installed or followed, by reading the lines that could do harm.
+- [find-a-skill](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/skills/find-a-skill/SKILL.md): Find an agent skill for a job among thousands that were read and counted, before writing the steps anew.
+- [classify.py](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/tools/classify.py): Folds copies and sorts the skills of data/inventory.jsonl by subject. Plain rules, no model.
+- [find.py](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/tools/find.py): Finds a skill by words in data/skills.jsonl. Plain code, standard library only.
+- [inventory.py](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/tools/inventory.py): One row for every skill (a folder with a SKILL.md) in the cloned repositories under sources/. Plain code, no model.
+- [look_at.py](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/tools/look_at.py): Prints the lines of a skill that a person should read before using it. Plain code, standard library only. File tools/look_at.py.
+- [make_pages.py](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/tools/make_pages.py): Writes README.md, by_subject/.md and NOTICE.md from the files in data/. Plain code; the same data gives the same pages.
+
+## Data and settings
+
+- [frameworks.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/data/frameworks.jsonl): Data file data/frameworks.jsonl of awesome-agent-skills-directories-and-frameworks. 20 lines. Fields: repo, what.
+- [left_out.json](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/data/left_out.json): Data file data/left_out.json of awesome-agent-skills-directories-and-frameworks. Fields: skill_files, repositories_wholly.
+- [repositories.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/data/repositories.jsonl): Data file data/repositories.jsonl of awesome-agent-skills-directories-and-frameworks. 163 lines.
+- [repository_facts.json](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/data/repository_facts.json): Data file data/repository_facts.json of awesome-agent-skills-directories-and-frameworks.
+- [skills.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/data/skills.jsonl): Data file data/skills.jsonl of awesome-agent-skills-directories-and-frameworks.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-agent-skills-directories-and-frameworks/blob/main/graph/connections.jsonl): what belongs to what
